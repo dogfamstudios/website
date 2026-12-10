@@ -30,42 +30,60 @@
 <main>
 <div class="page-head"><div class="wrap"><h1 class="title">Delete your Raidbeard account</h1><p>Raidbeard by DogFam Studios</p></div></div>
 <div class="doc"><div class="wrap">
-<p>You can delete your <strong>Raidbeard</strong> account and its game data at any time, in the Game or by e-mail.
-You do not need to have the Game installed to request deletion.</p>
+<p class="lead-sm">You can delete your <strong>Raidbeard</strong> account and all its game data at any time — in the Game, or by e-mail without the app. To protect you from mistakes and stolen devices, every deletion starts with a <strong>7-day safety period</strong> that you can cancel.</p>
+<div class="paths"><a class="path" href="#in-game"><span class="tag">Fastest</span><span class="pico">⚙️</span><strong>In the Game</strong><span>Start the deletion yourself in a minute. Cancel any time during the 7 days.</span></a><a class="path" href="#by-email"><span class="tag">No app needed</span><span class="pico">✉️</span><strong>By e-mail</strong><span>Can't open the Game? Prepare a request below and our support crew handles it.</span></a></div>
 
-<h2>Option 1 — In the Game (instant)</h2>
-<ol class="steps">
-<li>Open Raidbeard and tap <strong>Settings</strong> (gear icon).</li>
-<li>Tap the red <strong>Delete account</strong> link at the bottom left.</li>
-<li>Type <strong>DELETE</strong> to confirm and tap the red button.</li>
-</ol>
-<p>Your account is deleted immediately and the Game starts a new, empty village.</p>
+<h2>How deletion works</h2>
+<ol class="timeline"><li><b>Day 0</b><strong>Request</strong><span>You confirm it's you. The deletion countdown starts.</span></li><li><b>Days 1–7</b><strong>Safety period</strong><span>The village can't be played. Changed your mind? Tap <strong>Cancel deletion</strong>.</span></li><li><b>Day 7</b><strong>Deleted for good</strong><span>Your village and all progress are permanently deleted.</span></li></ol>
 
-<h2>Option 2 — By e-mail (no app needed)</h2>
-<ol class="steps">
-<li>Send an e-mail to <a href="mailto:support@dogfamstudios.com?subject=Raidbeard%20account%20deletion">support@dogfamstudios.com</a> with the subject <strong>"Account deletion"</strong>.</li>
-<li>Include your <strong>captain name</strong> and, if you protected your account, the e-mail address or the Google / Apple account you used.</li>
-<li>We may ask you to confirm the account is yours. We delete the account within <strong>30 days</strong> and reply when it is done.</li>
-</ol>
-<a class="btn" href="mailto:support@dogfamstudios.com?subject=Raidbeard%20account%20deletion">Request deletion by e-mail</a>
+<h2 id="in-game">Option 1 — In the Game</h2>
+<ol class="steps"><li>Open Raidbeard and tap <strong>Settings</strong> (gear icon).</li><li>Tap <strong>MORE SETTINGS</strong>, then the red <strong>DELETE</strong> button next to <strong>Delete my account</strong>.</li><li>Type <strong>DELETE</strong> and tap the red button.</li><li>Confirm it's you: sign in with the <strong>Apple</strong> or <strong>Google Play</strong> account linked to your village, or enter your account protection <strong>password</strong>.</li><li>The <strong>Account being deleted</strong> screen shows the time left. Tap <strong>Cancel deletion</strong> to keep your village, or <strong>Play as guest</strong> to start a new village meanwhile.</li></ol>
+<p class="note">📱 If your village is open on another device, that device is signed out right away.</p>
+
+<h2 id="by-email">Option 2 — By e-mail</h2>
+<p>Fill in what you know and press the button: your e-mail app opens with a ready-made request. Nothing is sent until you send it yourself.</p>
+<form class="reqcard" id="delreq" data-to="support@dogfamstudios.com" data-subj="Raidbeard account deletion" data-greet="Hello DogFam Studios support," data-ask="please delete my Raidbeard account and all its game data." data-lc="Captain code" data-ln="Captain name" data-lp="Protected with" data-sign="Thank you!">
+  <div class="reqhead"><span>✉️</span><div><strong>support@dogfamstudios.com</strong><small>DogFam Studios</small></div></div>
+  <label>Captain code<input name="code" autocomplete="off" spellcheck="false" maxlength="32" placeholder="A1B2C3D4E5F6"><small>In the Game: Friends tab → <em>Your captain code</em> → copy</small></label>
+  <label>Captain name<input name="name" autocomplete="off" maxlength="40"></label>
+  <label>How is your village protected?<select name="prot"><option>Not sure</option><option>Apple</option><option>Google Play</option><option>E-mail and password</option><option>Not protected</option></select></label>
+  <div class="reqbtns"><button class="btn" type="submit">Prepare deletion e-mail</button><button class="linkbtn" type="button" id="delcopy">Copy text instead</button></div>
+  <p class="copied" id="delout" hidden>Copied! Paste it into an e-mail to <a href="mailto:support@dogfamstudios.com">support@dogfamstudios.com</a></p>
+</form>
+<h3>What happens next</h3>
+<ol class="steps"><li>We reply to confirm the account is yours — from the e-mail address you protected it with, or with a short check in the Game.</li><li>We start the deletion. <strong>To cancel, reply to our e-mail</strong> before we confirm that it is done.</li><li>Your account is permanently deleted <strong>within 30 days</strong> of your request and we let you know.</li></ol>
 
 <h2>What is deleted</h2>
-<ul>
-<li>Your game account and player profile, captain name, village, resources, troops, heroes, gems and items</li>
-<li>Campaign, achievement and season progress, leaderboard entries and clan membership</li>
-<li>Account protection data (linked e-mail and password)</li>
-</ul>
+<ul class="ticks"><li>Your game account and player profile, captain name, village, resources, troops, heroes, gems and items</li><li>Campaign, achievement and season progress, leaderboard entries, friends and crew membership</li><li>Your sign-in: links to your Apple and Google Play accounts, and your account protection e-mail address and password</li></ul>
 
 <h2>What may be kept, and for how long</h2>
-<ul>
-<li><strong>Crash reports</strong> are kept by Firebase Crashlytics for up to 90 days, then deleted automatically.</li>
-<li><strong>Chat messages</strong> already sent may stay visible to other players until the chat history expires.</li>
-<li><strong>Purchase records</strong> may be kept as long as required by tax and accounting laws.</li>
-</ul>
-<div class="box warn"><strong>Deletion cannot be undone.</strong> Gems and items bought with real money are lost and are not refunded by deleting your account.</div>
-<p>More details: <a href="privacy.html">Privacy Policy</a>.</p>
-</div></div>
+<ul><li><strong>Crash reports</strong> are kept by Firebase Crashlytics for up to 90 days, then deleted automatically.</li><li><strong>Chat messages</strong> already sent may stay visible to other players until the chat history expires.</li><li><strong>Purchase records</strong> may be kept as long as required by tax and accounting laws.</li></ul>
+<div class="box warn"><strong>After the safety period, deletion cannot be undone.</strong> Gems and items bought with real money are lost and are not refunded by deleting your account.</div>
 
+<h2>Questions</h2>
+<details><summary>Can I play while my account is being deleted?</summary><p>No. During the 7 days the village is locked on every device. You can cancel the deletion, or play as a guest with a new village.</p></details><details><summary>I changed my mind. How do I cancel?</summary><p>Open the Game and tap <strong>Cancel deletion</strong> before the countdown ends. For e-mail requests, reply to our e-mail.</p></details><details><summary>Will deleting my account refund my purchases?</summary><p>No. To ask about a purchase, contact the App Store or Google Play first.</p></details><details><summary>I don't have my captain code.</summary><p>Send your captain name and the Apple / Google Play account or e-mail you protected the village with. We may ask a few questions to make sure the village is yours.</p></details>
+<p>More details: <a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a></p>
+</div></div>
+<script>
+(function(){
+  var f=document.getElementById('delreq'); if(!f) return;
+  var d=f.dataset;
+  function text(){
+    var c=f.code.value.trim()||'-', n=f.name.value.trim()||'-', p=f.prot.options[f.prot.selectedIndex].text;
+    return d.greet+'\n\n'+d.ask+'\n\n'+d.lc+': '+c+'\n'+d.ln+': '+n+'\n'+d.lp+': '+p+'\n\n'+d.sign;
+  }
+  function subj(){ var c=f.code.value.trim(); return d.subj+(c?' — '+c:''); }
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    location.href='mailto:'+d.to+'?subject='+encodeURIComponent(subj())+'&body='+encodeURIComponent(text());
+  });
+  document.getElementById('delcopy').addEventListener('click',function(){
+    var t=subj()+'\n\n'+text(), o=document.getElementById('delout');
+    function done(){ o.hidden=false; }
+    if(navigator.clipboard){ navigator.clipboard.writeText(t).then(done,done); } else { done(); }
+  });
+})();
+</script>
 </main>
 <footer><div class="wrap">
   <div class="studio"><img src="assets/img/dogfam_logo.webp" alt="DogFam Studios" width="54" height="54"><div>© 2026 DogFam Studios. All rights reserved.<br><a href="mailto:support@dogfamstudios.com">support@dogfamstudios.com</a></div></div>
