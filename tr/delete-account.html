@@ -30,42 +30,60 @@
 <main>
 <div class="page-head"><div class="wrap"><h1 class="title"><span lang="en">Raidbeard</span> hesabını sil</h1><p>Raidbeard — DogFam Studios</p></div></div>
 <div class="doc"><div class="wrap">
-<p><strong>Raidbeard</strong> hesabını ve oyun verini istediğin zaman Oyunda veya e-postayla silebilirsin.
-Silme isteği için Oyunun yüklü olması gerekmez.</p>
+<p class="lead-sm"><strong>Raidbeard</strong> hesabını ve tüm oyun verini istediğin zaman silebilirsin — Oyunda ya da uygulama olmadan e-postayla. Seni yanlışlıklara ve çalınan cihazlara karşı korumak için her silme, iptal edebileceğin <strong>7 günlük güvenlik süresiyle</strong> başlar.</p>
+<div class="paths"><a class="path" href="#in-game"><span class="tag">En hızlı</span><span class="pico">⚙️</span><strong>Oyunda</strong><span>Silmeyi bir dakikada kendin başlat. 7 gün boyunca istediğin an iptal et.</span></a><a class="path" href="#by-email"><span class="tag">Uygulama gerekmez</span><span class="pico">✉️</span><strong>E-postayla</strong><span>Oyunu açamıyor musun? Aşağıda isteğini hazırla, destek ekibimiz halletsin.</span></a></div>
 
-<h2>1. yol — Oyunda (anında)</h2>
-<ol class="steps">
-<li>Raidbeard'ı aç ve <strong>Ayarlar</strong>'a (dişli simgesi) dokun.</li>
-<li>Sol alttaki kırmızı <strong>Hesabı sil</strong> bağlantısına dokun.</li>
-<li>Onay için <strong>SİL</strong> yaz ve kırmızı düğmeye dokun.</li>
-</ol>
-<p>Hesabın hemen silinir ve Oyun yeni, boş bir köyle başlar.</p>
+<h2>Silme nasıl işler</h2>
+<ol class="timeline"><li><b>0. gün</b><strong>İstek</strong><span>Sen olduğunu doğrularsın. Silme geri sayımı başlar.</span></li><li><b>1–7. gün</b><strong>Güvenlik süresi</strong><span>Köyle oynanamaz. Fikrini mi değiştirdin? <strong>Silmeyi iptal et</strong>'e dokun.</span></li><li><b>7. gün</b><strong>Kalıcı olarak silinir</strong><span>Köyün ve tüm ilerlemen kalıcı olarak silinir.</span></li></ol>
 
-<h2>2. yol — E-postayla (uygulama gerekmez)</h2>
-<ol class="steps">
-<li><a href="mailto:support@dogfamstudios.com?subject=Raidbeard%20hesap%20silme">support@dogfamstudios.com</a> adresine <strong>"Hesap silme"</strong> konulu bir e-posta gönder.</li>
-<li><strong>Kaptan adını</strong> ve hesabını koruduysan kullandığın e-posta adresini ya da Google / Apple hesabını yaz.</li>
-<li>Hesabın sana ait olduğunu doğrulamanı isteyebiliriz. Hesabı <strong>30 gün</strong> içinde siler, bitince haber veririz.</li>
-</ol>
-<a class="btn" href="mailto:support@dogfamstudios.com?subject=Raidbeard%20hesap%20silme">E-postayla silme iste</a>
+<h2 id="in-game">1. yol — Oyunda</h2>
+<ol class="steps"><li>Raidbeard'ı aç ve <strong>Ayarlar</strong>'a (dişli simgesi) dokun.</li><li><strong>DİĞER AYARLAR</strong>'a, sonra <strong>Hesabımı sil</strong> satırındaki kırmızı <strong>SİL</strong> düğmesine dokun.</li><li><strong>SİL</strong> yaz ve kırmızı düğmeye dokun.</li><li>Sen olduğunu doğrula: köyüne bağlı <strong>Apple</strong> ya da <strong>Google Play</strong> hesabıyla giriş yap veya hesap koruma <strong>şifreni</strong> gir.</li><li><strong>Hesap siliniyor</strong> ekranı kalan süreyi gösterir. Köyünü tutmak için <strong>Silmeyi iptal et</strong>'e, bu sürede yeni köyle oynamak için <strong>Misafir olarak oyna</strong>'ya dokun.</li></ol>
+<p class="note">📱 Köyün başka bir cihazda açıksa o cihazdaki oturum hemen kapanır.</p>
+
+<h2 id="by-email">2. yol — E-postayla</h2>
+<p>Bildiklerini doldur ve düğmeye bas: e-posta uygulaman hazır bir istekle açılır. Sen göndermeden hiçbir şey gönderilmez.</p>
+<form class="reqcard" id="delreq" data-to="support@dogfamstudios.com" data-subj="Raidbeard hesap silme" data-greet="Merhaba DogFam Studios destek ekibi," data-ask="Raidbeard hesabımı ve tüm oyun verimi silmenizi istiyorum." data-lc="Kaptan kodu" data-ln="Kaptan adı" data-lp="Koruma" data-sign="Teşekkürler!">
+  <div class="reqhead"><span>✉️</span><div><strong>support@dogfamstudios.com</strong><small>DogFam Studios</small></div></div>
+  <label>Kaptan kodu<input name="code" autocomplete="off" spellcheck="false" maxlength="32" placeholder="A1B2C3D4E5F6"><small>Oyunda: Arkadaşlar sekmesi → <em>Kaptan kodun</em> → kopyala</small></label>
+  <label>Kaptan adı<input name="name" autocomplete="off" maxlength="40"></label>
+  <label>Köyün nasıl korunuyor?<select name="prot"><option>Emin değilim</option><option>Apple</option><option>Google Play</option><option>E-posta ve şifre</option><option>Korumasız</option></select></label>
+  <div class="reqbtns"><button class="btn" type="submit">Silme e-postasını hazırla</button><button class="linkbtn" type="button" id="delcopy">Bunun yerine metni kopyala</button></div>
+  <p class="copied" id="delout" hidden>Kopyalandı! Bir e-postaya yapıştırıp şu adrese gönder: <a href="mailto:support@dogfamstudios.com">support@dogfamstudios.com</a></p>
+</form>
+<h3>Sonra ne olur</h3>
+<ol class="steps"><li>Hesabın sana ait olduğunu doğrulamak için yanıt veririz — hesabı koruduğun e-posta adresinden ya da Oyunda kısa bir kontrolle.</li><li>Silmeyi başlatırız. <strong>İptal etmek için e-postamıza yanıt ver</strong> (silmenin bittiğini bildirmeden önce).</li><li>Hesabın isteğinden itibaren <strong>30 gün içinde</strong> kalıcı olarak silinir ve sana haber veririz.</li></ol>
 
 <h2>Neler silinir</h2>
-<ul>
-<li>Oyun hesabın ve oyuncu profilin, kaptan adın, köyün, kaynakların, askerlerin, kahramanların, elmasların ve eşyaların</li>
-<li>Sefer, başarım ve sezon ilerlemen, sıralama kayıtların ve klan üyeliğin</li>
-<li>Hesap koruma bilgilerin (bağlı e-posta ve şifre)</li>
-</ul>
+<ul class="ticks"><li>Oyun hesabın ve oyuncu profilin, kaptan adın, köyün, kaynakların, askerlerin, kahramanların, elmasların ve eşyaların</li><li>Sefer, başarım ve sezon ilerlemen, sıralama kayıtların, arkadaşların ve tayfa üyeliğin</li><li>Giriş bilgilerin: Apple ve Google Play bağlantıların, hesap koruma e-posta adresin ve şifren</li></ul>
 
 <h2>Neler, ne kadar süre saklanabilir</h2>
-<ul>
-<li><strong>Çökme raporları</strong> Firebase Crashlytics'te en fazla 90 gün kalır, sonra kendiliğinden silinir.</li>
-<li>Gönderilmiş <strong>sohbet mesajları</strong> sohbet geçmişi dolana kadar diğer oyunculara görünebilir.</li>
-<li><strong>Satın alma kayıtları</strong> vergi ve muhasebe yasalarının gerektirdiği süre kadar saklanabilir.</li>
-</ul>
-<div class="box warn"><strong>Silme geri alınamaz.</strong> Gerçek parayla alınan elmas ve eşyalar kaybolur; hesap silmek para iadesi sağlamaz.</div>
-<p>Ayrıntılar: <a href="privacy.html">Gizlilik Politikası</a>.</p>
-</div></div>
+<ul><li><strong>Çökme raporları</strong> Firebase Crashlytics'te en fazla 90 gün kalır, sonra kendiliğinden silinir.</li><li>Gönderilmiş <strong>sohbet mesajları</strong> sohbet geçmişi dolana kadar diğer oyunculara görünebilir.</li><li><strong>Satın alma kayıtları</strong> vergi ve muhasebe yasalarının gerektirdiği süre kadar saklanabilir.</li></ul>
+<div class="box warn"><strong>Güvenlik süresi bitince silme geri alınamaz.</strong> Gerçek parayla alınan elmas ve eşyalar kaybolur; hesap silmek para iadesi sağlamaz.</div>
 
+<h2>Sorular</h2>
+<details><summary>Hesabım silinirken oynayabilir miyim?</summary><p>Hayır. 7 gün boyunca köy her cihazda kilitlidir. Silmeyi iptal edebilir ya da misafir olarak yeni bir köyle oynayabilirsin.</p></details><details><summary>Fikrimi değiştirdim. Nasıl iptal ederim?</summary><p>Geri sayım bitmeden Oyunu açıp <strong>Silmeyi iptal et</strong>'e dokun. E-postayla istediysen e-postamıza yanıt ver.</p></details><details><summary>Hesabımı silersem satın aldıklarım iade edilir mi?</summary><p>Hayır. Bir satın alma için önce App Store ya da Google Play ile iletişime geç.</p></details><details><summary>Kaptan kodum yok.</summary><p>Kaptan adını ve köyü koruduğun Apple / Google Play hesabını ya da e-postayı yaz. Köyün sana ait olduğundan emin olmak için birkaç soru sorabiliriz.</p></details>
+<p>Ayrıntılar: <a href="privacy.html">Gizlilik Politikası</a> · <a href="support.html">Destek</a></p>
+</div></div>
+<script>
+(function(){
+  var f=document.getElementById('delreq'); if(!f) return;
+  var d=f.dataset;
+  function text(){
+    var c=f.code.value.trim()||'-', n=f.name.value.trim()||'-', p=f.prot.options[f.prot.selectedIndex].text;
+    return d.greet+'\n\n'+d.ask+'\n\n'+d.lc+': '+c+'\n'+d.ln+': '+n+'\n'+d.lp+': '+p+'\n\n'+d.sign;
+  }
+  function subj(){ var c=f.code.value.trim(); return d.subj+(c?' — '+c:''); }
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    location.href='mailto:'+d.to+'?subject='+encodeURIComponent(subj())+'&body='+encodeURIComponent(text());
+  });
+  document.getElementById('delcopy').addEventListener('click',function(){
+    var t=subj()+'\n\n'+text(), o=document.getElementById('delout');
+    function done(){ o.hidden=false; }
+    if(navigator.clipboard){ navigator.clipboard.writeText(t).then(done,done); } else { done(); }
+  });
+})();
+</script>
 </main>
 <footer><div class="wrap">
   <div class="studio"><img src="../assets/img/dogfam_logo.webp" alt="DogFam Studios" width="54" height="54"><div>© 2026 DogFam Studios. Tüm hakları saklıdır.<br><a href="mailto:support@dogfamstudios.com">support@dogfamstudios.com</a></div></div>
